@@ -1,77 +1,182 @@
 /*=============== SHOW MODAL ===============*/
-const showModal = (openButton, modalContent) =>{
-    const openBtn = document.getElementById(openButton)
-    const modalContainer = document.getElementById(modalContent)
-    
-    if(openBtn && modalContainer){
-        openBtn.addEventListener('click', ()=>{
-            modalContainer.classList.add('show-modal')
-            document.querySelector('body').style.overflowY = 'hidden'
+const showModal = (openButton, modalContent) => {
+  const openBtn = document.getElementById(openButton);
+  const modalContainer = document.getElementById(modalContent);
 
-            window.onclick = function(event)
-            {
-                if (event.target == modalContainer) {
-                    modalContainer.classList.remove('show-modal')
-                    document.querySelector('body').style.overflowY = 'scroll'
-                }
-            }
-        })
-    }
-}
+  if (openBtn && modalContainer) {
+    openBtn.addEventListener("click", () => {
+      modalContainer.classList.add("show-modal");
+      document.querySelector("body").style.overflowY = "hidden";
 
-showModal('togeemu-modal-button','togeemu-modal')
-showModal('bodycombat-modal-button','bodycombat-modal')
-showModal('danievan-modal-button','danievan-modal')
-showModal('brokenechoes-modal-button','brokenechoes-modal')
-showModal('hitchhiker-modal-button','hitchhiker-modal')
-showModal('pinzo-modal-button','pinzo-modal')
+      window.onclick = function (event) {
+        if (event.target == modalContainer) {
+          modalContainer.classList.remove("show-modal");
+          document.querySelector("body").style.overflowY = "scroll";
+        }
+      };
+    });
+  }
+};
+
+showModal("twilightcore-modal-button", "twilightcore-modal");
+showModal("togeemu-modal-button", "togeemu-modal");
+showModal("bodycombat-modal-button", "bodycombat-modal");
+showModal("danievan-modal-button", "danievan-modal");
+showModal("brokenechoes-modal-button", "brokenechoes-modal");
+showModal("hitchhiker-modal-button", "hitchhiker-modal");
+showModal("pinzo-modal-button", "pinzo-modal");
 
 /*=============== CLOSE MODAL ===============*/
-function closeModal(){
-    const modalContainer = document.getElementsByClassName('show-modal')[0]
-    modalContainer.classList.remove('show-modal')
-    document.querySelector('body').style.overflowY = 'scroll'
+function closeModal() {
+  const modalContainer = document.getElementsByClassName("show-modal")[0];
+  modalContainer.classList.remove("show-modal");
+  document.querySelector("body").style.overflowY = "scroll";
 }
 
-const closeBtn = document.querySelectorAll('#close-modal')
-closeBtn.forEach(c => c.addEventListener('click', closeModal))
-
+const closeBtn = document.querySelectorAll("#close-modal");
+closeBtn.forEach((c) => c.addEventListener("click", closeModal));
 
 /*=============== FACTS ===============*/
 let lastNum = -1;
 
-function refact(){
+function refact() {
+  const randomMessage = () => {
+    let result = Math.floor(Math.random() * facts.length);
 
-    const facts = [
-        "My first game development engine was GameMaker. The second was Wario Ware: DIY.",
-        "I'm always in some sort of idle dance, <nobr>Cuphead-style</nobr>.",
-        "Someone abandoned a duck on our yard once, so we adopted it for a year. Its name was Colorines.",
-        "I'm a certified wedge cheese hater.",
-        "Two of my favorite game franchises are Dark Souls and Kirby. Maybe opposites attract?",
-        "People say I have the softest cheeks they have ever seen. I agree.",
-        "I love cooking with bananas as an ingredient.",
-        "Some of my favorite Pokémon are Whimsicott, Rotom and Porygon2.",
-        "Almost all of my daily music listening is comprised of game soundtracks.",
-    ]
-
-    const randomMessage = () => 
-    {
-        let result = Math.floor(Math.random() * facts.length);
-
-        while(result == lastNum)
-        {
-            result = Math.floor(Math.random() * facts.length);
-        }
-
-        lastNum = result;
-        
-        
-        return facts[(result)];
+    while (result == lastNum) {
+      result = Math.floor(Math.random() * facts.length);
     }
 
-    document.getElementsByClassName('fact-container')[0].innerHTML = randomMessage()
+    lastNum = result;
+
+    return facts[result];
+  };
+
+  document.getElementsByClassName("fact-container")[0].innerHTML =
+    randomMessage();
 }
 
-const refactBtn = document.querySelectorAll('.refact-button')
-refactBtn.forEach(c => c.addEventListener('click', refact))
-refact()
+const refactBtn = document.querySelectorAll(".refact-button");
+refactBtn.forEach((c) => c.addEventListener("click", refact));
+refact();
+
+document.getElementById("hero-subtitle").textContent = hero.subtitle;
+document.getElementById("hero-intro").textContent = hero.intro;
+document.getElementById("hero-cv-link").href = hero.cvLink;
+document.getElementById("hero-mail-link").href = hero.mailLink;
+document.getElementById("hero-linkedin-link").href = hero.linkedinLink;
+document.getElementById("hero-itchio-link").href = hero.itchioLink;
+
+document.getElementById("about-description").innerHTML = about.description
+  .map((j) => addDescriptionParagraph(j))
+  .join("");
+
+document.getElementById("about-section1-title").textContent =
+  about.section1.title;
+document.getElementById("about-section1-subtitle").textContent =
+  about.section1.subtitle;
+
+document.getElementById("about-section2-title").textContent =
+  about.section2.title;
+document.getElementById("about-section2-subtitle").textContent =
+  about.section2.subtitle;
+
+document.getElementById("about-section3-title").textContent =
+  about.section3.title;
+document.getElementById("about-section3-subtitle").textContent =
+  about.section3.subtitle;
+
+document.getElementById("about-section4-title").textContent =
+  about.section4.title;
+document.getElementById("about-section4-subtitle").textContent =
+  about.section4.subtitle;
+
+document.getElementById("whatIDo-section1-title").textContent =
+  whatIDo.section1.title;
+document.getElementById("whatIDo-section1-subtitle").textContent =
+  whatIDo.section1.subtitle;
+
+document.getElementById("whatIDo-section2-title").textContent =
+  whatIDo.section2.title;
+document.getElementById("whatIDo-section2-subtitle").textContent =
+  whatIDo.section2.subtitle;
+
+document.getElementById("whatIDo-section3-title").textContent =
+  whatIDo.section3.title;
+document.getElementById("whatIDo-section3-subtitle").textContent =
+  whatIDo.section3.subtitle;
+
+document.getElementById("whatIDo-section4-title").textContent =
+  whatIDo.section4.title;
+document.getElementById("whatIDo-section4-subtitle").textContent =
+  whatIDo.section4.subtitle;
+
+document.getElementById("whatIDo-section5-title").textContent =
+  whatIDo.section5.title;
+document.getElementById("whatIDo-section5-subtitle").textContent =
+  whatIDo.section5.subtitle;
+
+projects.forEach((p) => {
+  document.getElementById("projects-container").appendChild(addProjectCard(p));
+});
+
+smallProjects.forEach((p) => {
+  document
+    .getElementById("small-projects-container")
+    .appendChild(addSmallProjectCard(p));
+});
+
+document.getElementById("contact-mail-link").href = hero.mailLink;
+document.getElementById("contact-linkedin-link").href = hero.linkedinLink;
+document.getElementById("contact-itchio-link").href = hero.itchioLink;
+
+function addDescriptionParagraph(p) {
+  return `
+    <p class="text-lg text-gray-400 leading-relaxed">
+        ${p}
+    </p>
+  `;
+}
+
+function addProjectCard(p) {
+  const cardTemplate = document
+    .getElementById("project-card-template")
+    .content.cloneNode(true);
+
+  cardTemplate.querySelector(".card-title").textContent = p.title;
+  cardTemplate.querySelector(".card-description").textContent = p.description;
+
+  cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
+    .map((j, i) => addTag(j, i))
+    .join("");
+
+  cardTemplate.querySelector(".card-image").src = p.image;
+
+  return cardTemplate;
+}
+
+function addSmallProjectCard(p) {
+  const cardTemplate = document
+    .getElementById("small-project-card-template")
+    .content.cloneNode(true);
+
+  cardTemplate.querySelector(".card-title").textContent = p.title;
+
+  cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
+    .map((j, i) => addTag(j, i))
+    .join("");
+
+  cardTemplate.querySelector(".card-image").src = p.image;
+
+  cardTemplate.querySelector(".card-onclick").onclick = () => {
+    window.open(p.link, "_blank", "noopener,noreferrer");
+  };
+
+  return cardTemplate;
+}
+
+function addTag(t, i) {
+  return `
+    <span class="px-2 py-1 tag-${i + 1} text-primary-color-${i + 2} rounded text-xs">${t}</span>
+  `;
+}
