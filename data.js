@@ -66,57 +66,109 @@ const whatIDo = {
 const projects = [
   {
     title: "TwilightCore Music Player",
-    description: "A playful music player developed with Angular and ASP.NET.",
+    subtitle: "A playful music player developed with Angular and ASP.NET.",
     tags: ["Angular", "ASP.NET", "Music Player"],
     image: "media/twilightcore/twilightcore.png",
     id: "twilightcore",
+    video: "media/togeemu/videos/togeemu_banner.mp4",
+    description: [
+      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
+      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
+    ],
   },
   {
     title: "Project Togeemu",
-    description: "A 10 minigame, WarioWare-inspired collection!",
+    subtitle: "A 10 minigame, WarioWare-inspired collection!",
     tags: ["Godot", "Minigames"],
     image: "media/togeemu/togeemu.png",
     id: "togeemu",
+    video: "media/togeemu/videos/togeemu_banner.mp4",
+    description: [
+      `Project Togeemu is a collection of 10 minigames I designed and
+      developed for a client using the Godot Engine.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
   {
     title: "Les Mills Bodycombat",
-    description:
+    subtitle:
       "An intense VR fitness game with challenging stages. The coaches will make you sweat!",
     tags: ["VR", "Live Service"],
     image: "media/bodycombat/bodycombat.png",
     id: "bodycombat",
+    video: "media/bodycombat/videos/bodycombat_banner.mp4",
+    description: [
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
+      based on the widely acclaimed Bodycombat training program, released 
+      for Meta Quest and PlayStation VR using Unity.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
   {
     title: "Dani & Evan: Dinosaur Books",
-    description:
+    subtitle:
       "A dinotastic interactive book, with exploration, minigames and collectables.",
     tags: ["Interactive book", "Minigames"],
     image: "media/danievan/danievan.png",
     id: "danievan",
+    video: "media/danievan/videos/danievan_banner.mp4",
+    description: [
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
+      based on the widely acclaimed Bodycombat training program, released 
+      for Meta Quest and PlayStation VR using Unity.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
   {
     title: "Broken Echoes",
-    description:
+    subtitle:
       "An action/adventure game with thrilling combat, cinematic cutscenes and cool music.",
     tags: ["Action/Adventure", "Indie"],
     image: "media/brokenechoes/brokenechoes.png",
     id: "brokenechoes",
+    video: "media/brokenechoes/videos/brokenechoes_banner.mp4",
+    description: [
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
+      based on the widely acclaimed Bodycombat training program, released 
+      for Meta Quest and PlayStation VR using Unity.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
   {
     title: "The Vanishing Hitchhiker",
-    description:
+    subtitle:
       "A spooky visual novel with choices and multiple endings, for the Nintendo Switch.",
     tags: ["Visual Novel"],
     image: "media/hitchhiker/hitchhiker.png",
     id: "hitchhiker",
+    video: "media/hitchhiker/videos/hitchhiker_banner.mp4",
+    description: [
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
+      based on the widely acclaimed Bodycombat training program, released 
+      for Meta Quest and PlayStation VR using Unity.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
   {
     title: "Pinzo's Smoothie Stand",
-    description:
+    subtitle:
       "A narrative puzzle game with 2.5D graphics, smoothies and talking sea creatures.",
     tags: ["Puzzle", "Prototype"],
     image: "media/pinzo/pinzo.png",
     id: "pinzo",
+    video: "media/pinzo/videos/pinzo_banner.mp4",
+    description: [
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
+      based on the widely acclaimed Bodycombat training program, released 
+      for Meta Quest and PlayStation VR using Unity.`,
+      `They are inspired by the absurdist style of Wario Ware and Rhythm
+      Heaven, and will be compiled in a future Steam release.`,
+    ],
   },
 ];
 

@@ -1,65 +1,3 @@
-/*=============== SHOW MODAL ===============*/
-const showModal = (openButton, modalContent) => {
-  const openBtn = document.getElementById(openButton);
-  const modalContainer = document.getElementById(modalContent);
-
-  if (openBtn && modalContainer) {
-    openBtn.addEventListener("click", () => {
-      modalContainer.classList.add("show-modal");
-      document.querySelector("body").style.overflowY = "hidden";
-
-      window.onclick = function (event) {
-        if (event.target == modalContainer) {
-          modalContainer.classList.remove("show-modal");
-          document.querySelector("body").style.overflowY = "scroll";
-        }
-      };
-    });
-  }
-};
-
-showModal("twilightcore-modal-button", "twilightcore-modal");
-showModal("togeemu-modal-button", "togeemu-modal");
-showModal("bodycombat-modal-button", "bodycombat-modal");
-showModal("danievan-modal-button", "danievan-modal");
-showModal("brokenechoes-modal-button", "brokenechoes-modal");
-showModal("hitchhiker-modal-button", "hitchhiker-modal");
-showModal("pinzo-modal-button", "pinzo-modal");
-
-/*=============== CLOSE MODAL ===============*/
-function closeModal() {
-  const modalContainer = document.getElementsByClassName("show-modal")[0];
-  modalContainer.classList.remove("show-modal");
-  document.querySelector("body").style.overflowY = "scroll";
-}
-
-const closeBtn = document.querySelectorAll("#close-modal");
-closeBtn.forEach((c) => c.addEventListener("click", closeModal));
-
-/*=============== FACTS ===============*/
-let lastNum = -1;
-
-function refact() {
-  const randomMessage = () => {
-    let result = Math.floor(Math.random() * facts.length);
-
-    while (result == lastNum) {
-      result = Math.floor(Math.random() * facts.length);
-    }
-
-    lastNum = result;
-
-    return facts[result];
-  };
-
-  document.getElementsByClassName("fact-container")[0].innerHTML =
-    randomMessage();
-}
-
-const refactBtn = document.querySelectorAll(".refact-button");
-refactBtn.forEach((c) => c.addEventListener("click", refact));
-refact();
-
 document.getElementById("hero-subtitle").textContent = hero.subtitle;
 document.getElementById("hero-intro").textContent = hero.intro;
 document.getElementById("hero-cv-link").href = hero.cvLink;
@@ -68,7 +6,13 @@ document.getElementById("hero-linkedin-link").href = hero.linkedinLink;
 document.getElementById("hero-itchio-link").href = hero.itchioLink;
 
 document.getElementById("about-description").innerHTML = about.description
-  .map((j) => addDescriptionParagraph(j))
+  .map((j) => {
+    return `
+    <p class="text-lg text-gray-400 leading-relaxed">
+        ${j}
+    </p>
+  `;
+  })
   .join("");
 
 document.getElementById("about-section1-title").textContent =
@@ -118,6 +62,7 @@ document.getElementById("whatIDo-section5-subtitle").textContent =
 
 projects.forEach((p) => {
   document.getElementById("projects-container").appendChild(addProjectCard(p));
+  document.getElementById("modals-container").appendChild(addModal(p));
 });
 
 smallProjects.forEach((p) => {
@@ -130,27 +75,23 @@ document.getElementById("contact-mail-link").href = hero.mailLink;
 document.getElementById("contact-linkedin-link").href = hero.linkedinLink;
 document.getElementById("contact-itchio-link").href = hero.itchioLink;
 
-function addDescriptionParagraph(p) {
-  return `
-    <p class="text-lg text-gray-400 leading-relaxed">
-        ${p}
-    </p>
-  `;
-}
-
 function addProjectCard(p) {
   const cardTemplate = document
     .getElementById("project-card-template")
     .content.cloneNode(true);
 
   cardTemplate.querySelector(".card-title").textContent = p.title;
-  cardTemplate.querySelector(".card-description").textContent = p.description;
+  cardTemplate.querySelector(".card-subtitle").textContent = p.subtitle;
 
   cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
     .map((j, i) => addTag(j, i))
     .join("");
 
   cardTemplate.querySelector(".card-image").src = p.image;
+
+  cardTemplate
+    .querySelector(".card-onclick")
+    .classList.add(p.id + "-modal-button");
 
   return cardTemplate;
 }
@@ -175,8 +116,97 @@ function addSmallProjectCard(p) {
   return cardTemplate;
 }
 
+function addModal(p) {
+  const modalTemplate = document
+    .getElementById("modal-template")
+    .content.cloneNode(true);
+
+  modalTemplate.querySelector(".modal-parent").id = p.id + "-modal";
+  modalTemplate.querySelector(".modal-title").textContent = p.title;
+
+  modalTemplate.querySelector(".modal-tags-container").innerHTML = p.tags
+    .map((j, i) => addTag(j, i))
+    .join("");
+
+  modalTemplate.querySelector(".modal-video").src = p.video;
+
+  modalTemplate.querySelector(".modal-description").innerHTML = p.description
+    .map((j) => {
+      return `
+    <p class="text-lg mb-8">
+        ${j}
+    </p>
+  `;
+    })
+    .join("");
+
+  return modalTemplate;
+}
+
 function addTag(t, i) {
   return `
     <span class="px-2 py-1 tag-${i + 1} text-primary-color-${i + 2} rounded text-xs">${t}</span>
   `;
 }
+
+/*=============== SHOW MODAL ===============*/
+const showModal = (openButton, modalContent) => {
+  const openBtn = document.querySelector(openButton);
+  const modalContainer = document.getElementById(modalContent);
+
+  if (openBtn && modalContainer) {
+    openBtn.addEventListener("click", () => {
+      modalContainer.classList.add("show-modal");
+      document.querySelector("body").style.overflowY = "hidden";
+
+      window.onclick = function (event) {
+        if (event.target == modalContainer) {
+          modalContainer.classList.remove("show-modal");
+          document.querySelector("body").style.overflowY = "scroll";
+        }
+      };
+    });
+  }
+};
+
+showModal(".twilightcore-modal-button", "twilightcore-modal");
+showModal(".togeemu-modal-button", "togeemu-modal");
+showModal(".bodycombat-modal-button", "bodycombat-modal");
+showModal(".danievan-modal-button", "danievan-modal");
+showModal(".brokenechoes-modal-button", "brokenechoes-modal");
+showModal(".hitchhiker-modal-button", "hitchhiker-modal");
+showModal(".pinzo-modal-button", "pinzo-modal");
+
+/*=============== CLOSE MODAL ===============*/
+function closeModal() {
+  const modalContainer = document.getElementsByClassName("show-modal")[0];
+  modalContainer.classList.remove("show-modal");
+  document.querySelector("body").style.overflowY = "scroll";
+}
+
+const closeBtn = document.querySelectorAll("#close-modal");
+closeBtn.forEach((c) => c.addEventListener("click", closeModal));
+
+/*=============== FACTS ===============*/
+let lastNum = -1;
+
+function refact() {
+  const randomMessage = () => {
+    let result = Math.floor(Math.random() * facts.length);
+
+    while (result == lastNum) {
+      result = Math.floor(Math.random() * facts.length);
+    }
+
+    lastNum = result;
+
+    return facts[result];
+  };
+
+  document.getElementsByClassName("fact-container")[0].innerHTML =
+    randomMessage();
+}
+
+const refactBtn = document.querySelectorAll(".refact-button");
+refactBtn.forEach((c) => c.addEventListener("click", refact));
+refact();

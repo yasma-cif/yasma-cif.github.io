@@ -150,7 +150,7 @@ html {
 
 /* Modals */
 
-.modal-container {
+.modal-parent {
   position: fixed;
   top: 0;
   left: 0;
