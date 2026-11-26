@@ -2,7 +2,7 @@ const hero = {
   subtitle: "Software Engineer | Game Programmer | Digital Tinkerer",
   intro:
     "Welcome to my webpage! Here you will find info about me, my skillset and my past projects. Feel free to reach out about anything!",
-  cvLink: "http://www.google.es",
+  cvLink: "/resume",
   mailLink: "mailto:yasma.cif@gmail.com",
   linkedinLink: "https://www.linkedin.com/in/yasmacif/",
   itchioLink: "https://yasma.itch.io/",
@@ -63,19 +63,7 @@ const whatIDo = {
   },
 };
 
-const projects = [
-  {
-    title: "TwilightCore Music Player",
-    subtitle: "A playful music player developed with Angular and ASP.NET.",
-    tags: ["Angular", "ASP.NET", "Music Player"],
-    image: "media/twilightcore/twilightcore.png",
-    id: "twilightcore",
-    video: "media/togeemu/videos/togeemu_banner.mp4",
-    description: [
-      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
-      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
-    ],
-  },
+const work = [
   {
     title: "Project Togeemu",
     subtitle: "A 10 minigame, WarioWare-inspired collection!",
@@ -123,13 +111,13 @@ const projects = [
     ],
   },
   {
-    title: "Broken Echoes",
+    title: "The Vanishing Hitchhiker",
     subtitle:
-      "An action/adventure game with thrilling combat, cinematic cutscenes and cool music.",
-    tags: ["Action/Adventure", "Indie"],
-    image: "media/brokenechoes/brokenechoes.png",
-    id: "brokenechoes",
-    video: "media/brokenechoes/videos/brokenechoes_banner.mp4",
+      "A spooky visual novel with choices and multiple endings, for the Nintendo Switch.",
+    tags: ["Visual Novel"],
+    image: "media/hitchhiker/hitchhiker.png",
+    id: "hitchhiker",
+    video: "media/hitchhiker/videos/hitchhiker_banner.mp4",
     description: [
       `Les Mills Bodycombat is a Virtual Reality live service fitness game 
       based on the widely acclaimed Bodycombat training program, released 
@@ -138,14 +126,30 @@ const projects = [
       Heaven, and will be compiled in a future Steam release.`,
     ],
   },
+];
+
+const projects = [
   {
-    title: "The Vanishing Hitchhiker",
+    title: "TwilightCore Music Player",
+    subtitle: "A playful music player developed with Angular and ASP.NET.",
+    tags: ["Angular", "ASP.NET", "Music Player"],
+    image: "media/twilightcore/twilightcore.png",
+    id: "twilightcore",
+    video: "media/twilightcore/videos/twilightcore.mp4",
+    description: [
+      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
+      "Pappsaspapspapspdpsafasoiknfojikasbnjkfibnaskjifbjkuasbf",
+    ],
+  },
+
+  {
+    title: "Broken Echoes",
     subtitle:
-      "A spooky visual novel with choices and multiple endings, for the Nintendo Switch.",
-    tags: ["Visual Novel"],
-    image: "media/hitchhiker/hitchhiker.png",
-    id: "hitchhiker",
-    video: "media/hitchhiker/videos/hitchhiker_banner.mp4",
+      "An action/adventure game with thrilling combat, cinematic cutscenes and cool music.",
+    tags: ["Action/Adventure", "Indie"],
+    image: "media/brokenechoes/brokenechoes.png",
+    id: "brokenechoes",
+    video: "media/brokenechoes/videos/brokenechoes_banner.mp4",
     description: [
       `Les Mills Bodycombat is a Virtual Reality live service fitness game 
       based on the widely acclaimed Bodycombat training program, released 

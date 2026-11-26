@@ -235,3 +235,18 @@ html {
 }
 
 /*///////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.bottom-border {
+  border-bottom: 2px solid var(--primary-color-1);
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 1fr;
+  justify-items: center;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}

@@ -60,6 +60,11 @@ document.getElementById("whatIDo-section5-title").textContent =
 document.getElementById("whatIDo-section5-subtitle").textContent =
   whatIDo.section5.subtitle;
 
+work.forEach((p) => {
+  document.getElementById("work-container").appendChild(addProjectCard(p));
+  document.getElementById("modals-container").appendChild(addModal(p));
+});
+
 projects.forEach((p) => {
   document.getElementById("projects-container").appendChild(addProjectCard(p));
   document.getElementById("modals-container").appendChild(addModal(p));
