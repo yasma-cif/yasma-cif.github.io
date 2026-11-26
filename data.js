@@ -1,7 +1,7 @@
 const hero = {
-  subtitle: "Software Engineer | Game Programmer | Digital Tinkerer",
+  subtitle: "Full-Stack Engineer | Game Programmer | Digital Tinkerer",
   intro:
-    "Welcome to my webpage! Here you will find info about me, my skillset and my past projects. Feel free to reach out about anything!",
+    "Welcome to my webpage! Here you will find info about me, my skillset and my work. Feel free to reach out!",
   cvLink: "/resume",
   mailLink: "mailto:yasma.cif@gmail.com",
   linkedinLink: "https://www.linkedin.com/in/yasmacif/",
@@ -10,24 +10,23 @@ const hero = {
 
 const about = {
   description: [
-    `Fascinated by computers since an early age, I have always loved learning about new technologies, how they work, 
-    and how to use them to craft new and interesting things. I see programming as a creative tool, and I also enjoy 
-    going beyond coding and learning about other adjacent fields.`,
-    `With more than 5 years of experience as a Software Engineer, I have worked on a wide range of projects, such as 
-    web apps, games, VR and mobile. I have taken ownership of products and shipped them from start to finish, including 
-    architecture decisions, implementation, testing, and deployment.`,
+    `Fascinated by computers since I was a kid, I have always loved learning about new technologies, how they work, and 
+    how to use them to craft cool things. To me, programming is a tool for endless creativity.`,
+    `In my 5 years of experience as a Software Engineer, I have been able to work on a wide range of projects: from web 
+    apps to mobile, games and VR. Taking ownership of products from design to store release, and maintaining live-service 
+    applications. I wonder what awaits next!`,
   ],
   section1: {
-    title: "5+",
+    title: "5",
     subtitle: "Years professional experience",
   },
   section2: {
-    title: "4+",
-    subtitle: "Games on storefronts",
+    title: "7",
+    subtitle: "Apps and games on storefronts",
   },
   section3: {
-    title: "3+",
-    subtitle: "Web apps online",
+    title: "11",
+    subtitle: "Projects completed",
   },
   section4: {
     title: "Only 1",
@@ -37,29 +36,29 @@ const about = {
 
 const whatIDo = {
   section1: {
-    title: "Software Engineering",
+    title: "Full-Stack Engineering",
     subtitle:
-      "Well versed in modern programming practices, I have experience across multiple languages and technologies.",
+      "Experienced in full-stack development, using modern frameworks and best engineering practices to build scalable applications.",
   },
   section2: {
     title: "Game Development",
     subtitle:
-      "Focused on Unity and Godot, I have shipped multiple games and I am familiar with the full game development pipeline.",
+      "Specialized in Unity and Godot, with experience shipping games and managing the full development pipeline.",
   },
   section3: {
     title: "Mobile Programming",
     subtitle:
-      "Experienced in Android development (with a touch of iOS too!), as well as storefront publishing.",
+      "Experienced in Android and iOS development, including app publishing and store deployment.",
   },
   section4: {
-    title: "Teamwork",
+    title: "Software Architecting",
     subtitle:
-      "We programmers thrive when we support each other! I believe in the power of teamwork and clear communication.",
+      "I build with scalability, maintainability, and testing in mind, following proven engineering practices.",
   },
   section5: {
     title: "...and more!",
     subtitle:
-      "I'm a multifaceted guy! I'm also into music production. And ceramics. I'm also learning Japanese!",
+      "My skillset goes beyond programming! I'm also into music production. And ceramics. Also learning Japanese!",
   },
 };
 
@@ -81,7 +80,7 @@ const work = [
   {
     title: "Les Mills Bodycombat",
     subtitle:
-      "An intense VR fitness game with challenging stages. The coaches will make you sweat!",
+      "An intense VR fitness app with challenging stages. The coaches will make you sweat!",
     tags: ["VR", "Live Service"],
     image: "media/bodycombat/bodycombat.png",
     id: "bodycombat",

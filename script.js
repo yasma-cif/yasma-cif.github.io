@@ -94,9 +94,7 @@ function addProjectCard(p) {
 
   cardTemplate.querySelector(".card-image").src = p.image;
 
-  cardTemplate
-    .querySelector(".card-onclick")
-    .classList.add(p.id + "-modal-button");
+  //cardTemplate.querySelector(".card-onclick").classList.add(p.id + "-modal-button");
 
   return cardTemplate;
 }
@@ -114,9 +112,9 @@ function addSmallProjectCard(p) {
 
   cardTemplate.querySelector(".card-image").src = p.image;
 
-  cardTemplate.querySelector(".card-onclick").onclick = () => {
+  /* cardTemplate.querySelector(".card-onclick").onclick = () => {
     window.open(p.link, "_blank", "noopener,noreferrer");
-  };
+  }; */
 
   return cardTemplate;
 }
