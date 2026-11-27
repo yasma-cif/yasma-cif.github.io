@@ -3,611 +3,66 @@
   <head>
     <title>Ismael Moyano's Webpage</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Ismael Moyano's portfolio webpage" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link rel="icon" type="image/svg+xml" href="media/favicon.png" />
-    <meta property="og:title" content="Ismael Moyano's Webpage" />
-    <meta
-      property="og:description"
-      content="Ismael Moyano's portfolio webpage"
-    />
-    <meta property="og:type" content="website" />
-
-    <!-- Tailwind CSS via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Font Awesome for icons -->
+    <link rel="icon" type="image/x-icon" href="media/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
     />
-
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- Custom Tailwind Config -->
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              "primary-color-1": "var(--primary-color-1)",
-              "primary-color-2": "var(--primary-color-2)",
-              "primary-color-3": "var(--primary-color-3)",
-              "primary-color-4": "var(--primary-color-4)",
-              "primary-color-5": "var(--primary-color-5)",
-              "primary-color-1-lighter": "var(--primary-color-1-lighter)",
-
-              "background-color": "var(--background-color)",
-              "accents-color": "var(--accents-color)",
-
-              "dark-card": "hsl(0, 0%, 0%)",
-            },
-            animation: {
-              float: "float 6s ease-in-out infinite",
-              "slide-up": "slideUp 1s ease-out",
-            },
-            keyframes: {
-              float: {
-                "0%, 100%": { transform: "translateY(0px)" },
-                "50%": { transform: "translateY(-20px)" },
-              },
-              slideUp: {
-                "0%": { transform: "translateY(20px)", opacity: "0" },
-                "100%": { transform: "translateY(0)", opacity: "1" },
-              },
-            },
-          },
-        },
-      };
-    </script>
   </head>
-  <body class="text-gray-200 aurora-bg">
-    <!-- Aurora overlay effect -->
-    <div class="aurora-overlay"></div>
-
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full glass-card backdrop-blur-lg z-50">
-      <div class="container mx-auto px-6 py-3">
-        <div class="flex justify-between items-center">
-          <div class="text-2xl font-bold gradient-text">Ismael Moyano</div>
-          <ul class="hidden md:flex space-x-8">
-            <li>
-              <a href="#home" class="hover:text-primary-color-1 transition"
-                >Home</a
-              >
-            </li>
-            <li>
-              <a href="#about" class="hover:text-primary-color-1 transition"
-                >About me</a
-              >
-            </li>
-            <li>
-              <a href="#services" class="hover:text-primary-color-1 transition"
-                >What I do</a
-              >
-            </li>
-            <li>
-              <a href="#portfolio" class="hover:text-primary-color-1 transition"
-                >My work</a
-              >
-            </li>
-            <li>
-              <a href="#contact" class="hover:text-primary-color-1 transition"
-                >Contact</a
-              >
-            </li>
-          </ul>
-          <!-- Mobile menu button -->
-          <button class="md:hidden" onclick="toggleMobileMenu()">
-            <i class="fas fa-bars text-xl"></i>
-          </button>
-        </div>
-        <!-- Mobile menu -->
-        <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
-          <a href="#home" class="block py-2 hover:text-primary-color-1">Home</a>
-          <a href="#about" class="block py-2 hover:text-primary-color-1"
-            >About me</a
-          >
-          <a href="#services" class="block py-2 hover:text-primary-color-1"
-            >What I do</a
-          >
-          <a href="#portfolio" class="block py-2 hover:text-primary-color-1"
-            >My work</a
-          >
-          <a href="#contact" class="block py-2 hover:text-primary-color-1"
-            >Contact</a
-          >
-        </div>
+  <body>
+    <section id="home" class="hero-section">
+      <h1 class="hero-title">Hello, I'm <span>Isma</span>!</h1>
+      <p class="hero-subtitle" id="hero-subtitle">Hello</p>
+      <p class="hero-intro" id="hero-intro">Hello</p>
+      <div class="hero-buttons-section">
+        <a class="hero-button" href="#portfolio">View My Work</a>
+        <a id="hero-cv-link" class="hero-button">Download CV</a>
       </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section
-      id="home"
-      class="bg-ex min-h-screen flex items-center justify-center pt-20 relative"
-    >
-      <div class="container mx-auto px-6 text-center z-10">
-        <div class="animate-slide-up">
-          <h1 class="text-5xl md:text-7xl font-bold mb-4">
-            Hello, I'm <span class="gradient-text">Isma!</span>
-          </h1>
-          <p
-            id="hero-subtitle"
-            class="text-xl md:text-2xl text-gray-400 mb-8"
-          ></p>
-          <p
-            id="hero-intro"
-            class="text-lg text-gray-400 max-w-2xl mx-auto mb-12"
-          ></p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="#portfolio"
-              class="px-8 py-3 bg-gradient-to-r from-primary-color-1 to-primary-color-2 rounded-full text-background-color font-semibold hover:shadow-lg hover:shadow-primary-color-1/50 transition transform hover:scale-105"
-            >
-              View My Work
-            </a>
-            <a
-              id="hero-cv-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="px-8 py-3 border-2 border-primary-color-1 hover:bg-primary-color-1 rounded-full hover:text-background-color transition transform hover:scale-105"
-            >
-              Download CV
-            </a>
-          </div>
-          <div class="mt-12 flex justify-center space-x-6">
-            <a
-              id="hero-mail-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-1 transition"
-              ><i class="fa-solid fa-envelope"></i
-            ></a>
-            <a
-              id="hero-linkedin-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-2 transition"
-              ><i class="fab fa-linkedin"></i
-            ></a>
-            <a
-              id="hero-itchio-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-4 transition"
-              ><i class="fa-brands fa-itch-io"></i
-            ></a>
-          </div>
-        </div>
-      </div>
-      <!-- Animated particles -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <div
-          class="absolute w-2 h-2 bg-primary-color-1 rounded-full animate-float"
-          style="top: 20%; left: 10%"
-        ></div>
-        <div
-          class="absolute w-2 h-2 bg-primary-color-2 rounded-full animate-float"
-          style="top: 60%; left: 80%; animation-delay: 1s"
-        ></div>
-        <div
-          class="absolute w-2 h-2 bg-primary-color-3 rounded-full animate-float"
-          style="top: 40%; left: 60%; animation-delay: 2s"
-        ></div>
-        <div
-          class="absolute w-2 h-2 bg-primary-color-4 rounded-full animate-float"
-          style="top: 80%; left: 30%; animation-delay: 3s"
-        ></div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 relative">
-      <div class="container mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">
-          About Me
-        </h2>
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div class="space-y-6">
-            <div id="about-description" class="space-y-6"></div>
-            <div class="grid grid-cols-2 gap-4 pt-4">
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section1-title"
-                  class="text-3xl font-bold text-primary-color-1-lighter"
-                ></div>
-                <div
-                  id="about-section1-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section2-title"
-                  class="text-3xl font-bold text-primary-color-2"
-                ></div>
-                <div
-                  id="about-section2-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section3-title"
-                  class="text-3xl font-bold text-primary-color-3"
-                ></div>
-                <div
-                  id="about-section3-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section4-title"
-                  class="text-3xl font-bold text-primary-color-4"
-                ></div>
-                <div
-                  id="about-section4-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-            </div>
-          </div>
-          <div class="relative">
-            <div
-              class="w-80 h-80 mx-auto rounded-full bg-gradient-to-br from-primary-color-1 via-primary-color-2 to-primary-color-3 p-1"
-            >
-              <div
-                class="w-full h-full rounded-full bg-background-color flex items-center justify-center"
-              >
-                <img src="media/ismael.png" style="border-radius: 50%" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-dark-card/30">
-      <div class="container mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">
-          What I Do
-        </h2>
-        <div class="flex flex-wrap justify-center gap-8">
-          <div
-            class="max-w-sm glass-card p-6 rounded-lg card-hover text-center"
-          >
-            <div
-              class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-color-1 to-primary-color-2 flex items-center justify-center"
-            >
-              <i
-                class="fa-solid fa-laptop-code text-2xl text-background-color"
-              ></i>
-            </div>
-            <h3
-              id="whatIDo-section1-title"
-              class="text-xl font-semibold mb-3"
-            ></h3>
-            <p id="whatIDo-section1-subtitle" class="text-gray-400"></p>
-          </div>
-
-          <div
-            class="max-w-sm glass-card p-6 rounded-lg card-hover text-center"
-          >
-            <div
-              class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-color-2 to-primary-color-3 flex items-center justify-center"
-            >
-              <i class="fa-solid fa-gamepad text-2xl text-background-color"></i>
-            </div>
-            <h3
-              id="whatIDo-section2-title"
-              class="text-xl font-semibold mb-3"
-            ></h3>
-            <p id="whatIDo-section2-subtitle" class="text-gray-400"></p>
-          </div>
-
-          <div
-            class="max-w-sm glass-card p-6 rounded-lg card-hover text-center"
-          >
-            <div
-              class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-color-3 to-primary-color-2 flex items-center justify-center"
-            >
-              <i
-                class="fa-solid fa-mobile-screen text-2xl text-background-color"
-              ></i>
-            </div>
-            <h3
-              id="whatIDo-section3-title"
-              class="text-xl font-semibold mb-3"
-            ></h3>
-            <p id="whatIDo-section3-subtitle" class="text-gray-400"></p>
-          </div>
-
-          <div
-            class="max-w-sm glass-card p-6 rounded-lg card-hover text-center"
-          >
-            <div
-              class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-color-3 to-primary-color-1 flex items-center justify-center"
-            >
-              <i
-                class="fa-solid fa-pen-ruler text-2xl text-background-color"
-              ></i>
-            </div>
-            <h3
-              id="whatIDo-section4-title"
-              class="text-xl font-semibold mb-3"
-            ></h3>
-            <p id="whatIDo-section4-subtitle" class="text-gray-400"></p>
-          </div>
-
-          <div
-            class="max-w-sm glass-card p-6 rounded-lg card-hover text-center"
-          >
-            <div
-              class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary-color-1 to-primary-color-3 flex items-center justify-center"
-            >
-              <i
-                class="fa-solid fa-ellipsis text-2xl text-background-color"
-              ></i>
-            </div>
-            <h3
-              id="whatIDo-section5-title"
-              class="text-xl font-semibold mb-3"
-            ></h3>
-            <p id="whatIDo-section5-subtitle" class="text-gray-400"></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="py-20">
-      <div class="container mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">
-          My Work
-        </h2>
-
-        <!-- Large projects -->
-
-        <div
-          id="work-container"
-          class="card-container bottom-border pb-8"
-        ></div>
-
-        <h2 class="text-4xl font-bold text-center mb-12 gradient-text pt-6">
-          My Projects
-        </h2>
-        <div
-          id="projects-container"
-          class="pb-8 flex flex-wrap justify-center gap-8"
-        ></div>
-
-        <div
-          id="small-projects-container"
-          class="flex flex-wrap justify-center gap-6"
-        ></div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-dark-card/30">
-      <div class="container mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">
-          Let's Chat!
-        </h2>
-        <div class="max-w-4xl mx-auto">
-          <div class="pb-6 flex justify-center space-x-6">
-            <a
-              id="contact-mail-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-1 transition"
-              ><i class="fa-solid fa-envelope"></i
-            ></a>
-            <a
-              id="contact-linkedin-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-2 transition"
-              ><i class="fab fa-linkedin"></i
-            ></a>
-            <a
-              id="contact-itchio-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-2xl hover:text-primary-color-4 transition"
-              ><i class="fa-brands fa-itch-io"></i
-            ></a>
-          </div>
-          <div class="grid md:grid-cols-2 gap-8 mb-8 flex items-center">
-            <form
-              class="space-y-4"
-              target="_blank"
-              action="https://formsubmit.co/1ea92e8bef658fb94e0e00c4254edb7f"
-              method="POST"
-            >
-              <input
-                type="text"
-                name="name"
-                placeholder="Name"
-                required
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              />
-              <input
-                type="email"
-                name="email"
-                placeholder="Email"
-                required
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              />
-              <textarea
-                name="message"
-                placeholder="Your Message"
-                required
-                rows="4"
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              ></textarea>
-              <button
-                type="submit"
-                class="w-full px-8 py-3 bg-gradient-to-r from-primary-color-1 to-primary-color-2 rounded-lg text-background-color font-semibold hover:shadow-lg hover:shadow-primary-color-1/50 transition transform hover:scale-105"
-              >
-                Send Message
-              </button>
-            </form>
-            <div
-              class="facts w-full mx-auto glass-card p-6 rounded-lg text-center"
-            >
-              <h3 class="text-xl font-semibold mb-12">
-                <nobr>✨ Here's</nobr> a random fact about <nobr>me! ✨</nobr>
-              </h3>
-              <div class="min-h-[110px] pb-8">
-                <p class="fact-container text-gray-400"></p>
-              </div>
-              <a
-                class="refact-button cursor-pointer px-8 py-3 bg-gradient-to-r from-primary-color-1 to-primary-color-2 rounded-full text-background-color font-semibold hover:shadow-lg hover:shadow-primary-color-1/50 transition transform hover:scale-105"
-              >
-                Re-fact
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-8 border-t border-accents-color">
-      <div class="container mx-auto px-6 text-center">
-        <p class="text-gray-400">© 2026 Ismael Moyano</p>
-      </div>
-    </footer>
-
-    <div id="modals-container"></div>
-
-    <template id="project-card-template">
-      <div class="card-onclick">
-        <div
-          class="max-w-sm max-h-sm glass-card rounded-lg overflow-hidden card-hover group"
-          id="twilightcore-modal-button"
+      <div class="socials-section">
+        <a
+          id="hero-mail-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          <div
-            class="bg-gradient-to-br from-primary-color-1 to-primary-color-2 flex items-center justify-center"
-          >
-            <img class="card-image" />
-          </div>
-          <div class="p-6">
-            <h3 class="card-title text-xl font-semibold mb-2"></h3>
-            <p class="card-subtitle text-gray-400 mb-4"></p>
-            <div class="card-tags-container flex flex-wrap gap-2 mb-4"></div>
-            <div class="flex items-center">
-              <!-- <a href="#" class="text-gray-400">
-                <i class="fa-regular fa-hand-pointer"></i> Click to learn more!
-              </a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </template>
-
-    <template id="small-project-card-template">
-      <div
-        class="card-onclick max-w-sm glass-card rounded-lg overflow-hidden card-hover group"
-      >
-        <div
-          class="bg-gradient-to-br from-primary-color-1 to-primary-color-2 flex items-center justify-center"
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a
+          id="hero-linkedin-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          <img class="card-image" style="height: auto; width: 260px" />
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a
+          id="hero-itchio-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-itch-io"></i>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text-section">
+          <div id="about-description" class="about-description"></div>
         </div>
-        <div class="p-4">
-          <h3 class="card-title text-xl font-semibold mb-2"></h3>
-          <div class="card-tags-container flex flex-wrap gap-2 mb-4"></div>
-          <div class="flex items-center">
-            <!-- <a href="#" class="text-gray-400">
-              <i class="fa-brands fa-itch-io"></i> See on itch.io!
-            </a>
-          </div> -->
+        <div class="image-background">
+          <img class="about-image" src="media/ismael.png" />
         </div>
       </div>
-    </template>
+    </section>
 
-    <template id="modal-template">
-      <div class="modal-parent">
-        <div class="modal-content glass-card backdrop-blur-3xl z-50">
-          <div class="bannervideo">
-            <video
-              class="modal-video"
-              style="border-radius: 12px"
-              width="100%"
-              height="auto"
-              autoplay
-              muted
-              loop
-              preload="none"
-            >
-              <source type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
-
-          <div class="p-8">
-            <h3 class="modal-title text-2xl font-semibold mb-2"></h3>
-            <div class="modal-tags-container flex flex-wrap gap-2 mb-4"></div>
-            <div class="modal-description"></div>
-          </div>
-        </div>
-      </div>
-    </template>
-
-    <script src="data.js"></script>
-    <script src="script.js"></script>
-
-    <script>
-      // Mobile menu toggle
-      function toggleMobileMenu() {
-        const menu = document.getElementById("mobileMenu");
-        menu.classList.toggle("hidden");
-      }
-
-      // Close mobile menu when clicking on a link
-      document.querySelectorAll("#mobileMenu a").forEach((link) => {
-        link.addEventListener("click", () => {
-          document.getElementById("mobileMenu").classList.add("hidden");
-        });
-      });
-
-      // Add animation on scroll
-      const observerOptions = {
-        threshold: 0.05,
-        rootMargin: "0px 0px -10px 0px",
-      };
-
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("animate-slide-up");
-          }
-        });
-      }, observerOptions);
-
-      // Observe sections for animation
-      document.querySelectorAll("section").forEach((section) => {
-        observer.observe(section);
-      });
-
-      // Smooth scroll for navigation links
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener("click", function (e) {
-          e.preventDefault();
-          const target = document.querySelector(this.getAttribute("href"));
-          if (target) {
-            target.scrollIntoView({
-              behavior: "smooth",
-              block: "start",
-            });
-          }
-        });
-      });
-    </script>
+    <section id="services" class="services-section">
+      <h2 class="section-title">What I Do</h2>
+    </section>
   </body>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
 </html>
