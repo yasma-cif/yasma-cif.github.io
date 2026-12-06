@@ -3,6 +3,11 @@
   src: url("./media/fonts/JetBrainsMono.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "OpenSans";
+  src: url("./media/fonts/Open Sans.ttf") format("truetype");
+}
+
 :root {
   --text-color: #c6d0f5;
   --subtext-color: #c6d0f5;
@@ -12,10 +17,11 @@
 
   --primary-color: #babbf1;
   --primary-color-2: #ef9f76;
+  --primary-color-3: #f4b8e4;
 }
 
 * {
-  font-family: "JetBrainsMono", sans-serif;
+  font-family: "OpenSans", sans-serif;
   box-sizing: border-box;
   padding: 0;
   margin: 0;
@@ -43,8 +49,9 @@ a {
 }
 
 .hero-title {
-  font-size: 5rem;
+  font-size: 7rem;
   font-weight: 800;
+  padding-bottom: 1rem;
 
   span {
     color: var(--primary-color-2);
@@ -53,13 +60,24 @@ a {
 
 .hero-subtitle {
   font-size: 1.6rem;
-  padding-bottom: 2rem;
+  padding-bottom: 4rem;
+  text-transform: uppercase;
+}
+
+.subtitle-dash {
+  position: relative;
+  font-size: 3rem;
+  top: 0.4rem;
+  align-self: center;
+  margin: 0 0.5rem;
 }
 
 .hero-intro {
   font-size: 1.2rem;
   max-width: 70%;
   padding-bottom: 2rem;
+  white-space: pre-line;
+  text-align: start;
 }
 
 .hero-buttons-section {
@@ -71,9 +89,10 @@ a {
 }
 
 .hero-button {
-  padding: 1rem 2rem;
-  background: var(--primary-color);
-  border-radius: calc(infinity * 1px);
+  font-size: 1.2rem;
+  padding: 0.8rem 2rem;
+  background: var(--primary-color-3);
+  /* border-radius: calc(infinity * 1px); */
   color: var(--crust-color);
 }
 
@@ -90,13 +109,19 @@ a {
 
 .section-title {
   text-align: center;
-  font-size: 2.5rem;
+  font-size: 3.2rem;
   font-weight: 600;
   padding-bottom: 3rem;
 }
 
 .about-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   padding: 3rem 0;
+  background-color: var(--crust-color);
+  border-top: 3px solid var(--primary-color);
 }
 
 .about-content {
@@ -106,14 +131,15 @@ a {
   justify-content: center;
   gap: 1rem;
   max-width: 80rem;
-  margin-inline: auto;
+  margin: 0 10rem;
 }
 
 .about-text-section {
 }
 
 .about-description {
-  font-size: 1.1rem;
+  color: var(--text-color);
+  font-size: 1.2rem;
 }
 
 .about-description > * + * {
@@ -136,4 +162,7 @@ a {
 }
 
 .services-section {
+  padding: 3rem 0;
+  background-color: var(--crust-color);
+  border-top: 3px solid var(--primary-color);
 }

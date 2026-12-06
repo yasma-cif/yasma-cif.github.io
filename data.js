@@ -1,7 +1,9 @@
 const hero = {
-  subtitle: "Full-Stack Engineer | Game Programmer | Digital Tinkerer",
-  intro:
-    "Welcome to my webpage! Here you will find info about me, my skillset and my work. Feel free to reach out!",
+  subtitle: [`Full-Stack Engineer`, `Game Programmer`, `Digital Tinkerer`],
+  intro: `Welcome to my webpage!\n
+    Here you will find info about me, my skillset and my work.\n
+    Feel free to reach out!
+    `,
   cvLink: "/resume",
   mailLink: "mailto:yasma.cif@gmail.com",
   linkedinLink: "https://www.linkedin.com/in/yasmacif/",

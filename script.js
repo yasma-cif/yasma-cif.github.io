@@ -1,5 +1,12 @@
-document.getElementById("hero-subtitle").textContent = hero.subtitle;
-document.getElementById("hero-intro").textContent = hero.intro;
+document.getElementById("hero-subtitle").innerHTML = hero.subtitle
+  .map((j) => {
+    return `
+    <span class="subtitle-dash">/</span><span>${j}</span> 
+  `;
+  })
+  .join("")
+  .concat(`<span class="subtitle-dash"> /</span>`);
+//document.getElementById("hero-intro").textContent = hero.intro;
 document.getElementById("hero-cv-link").href = hero.cvLink;
 document.getElementById("hero-mail-link").href = hero.mailLink;
 document.getElementById("hero-linkedin-link").href = hero.linkedinLink;
