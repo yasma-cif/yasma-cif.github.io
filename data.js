@@ -39,28 +39,23 @@ const about = {
 const whatIDo = {
   section1: {
     title: "Full-Stack Engineering",
-    subtitle:
-      "Experienced in full-stack development, using modern frameworks and best engineering practices to build scalable applications.",
+    text: "Experienced in full-stack development, using modern frameworks and best engineering practices to build scalable applications.",
   },
   section2: {
     title: "Game Development",
-    subtitle:
-      "Specialized in Unity and Godot, with experience shipping games and managing the full development pipeline.",
+    text: "Specialized in Unity and Godot, with experience shipping games and managing the full development pipeline.",
   },
   section3: {
     title: "Mobile Programming",
-    subtitle:
-      "Experienced in Android and iOS development, including app publishing and store deployment.",
+    text: "Experienced in Android and iOS development, including app publishing and store deployment.",
   },
   section4: {
     title: "Software Architecting",
-    subtitle:
-      "I build with scalability, maintainability, and testing in mind, following proven engineering practices.",
+    text: "I build with scalability, maintainability, and testing in mind, following proven engineering practices.",
   },
   section5: {
     title: "...and more!",
-    subtitle:
-      "My skillset goes beyond programming! I'm also into music production. And ceramics. Also learning Japanese!",
+    text: "My skillset goes beyond programming! I'm also into music production. And ceramics. Also learning Japanese!",
   },
 };
 

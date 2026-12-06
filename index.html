@@ -11,42 +11,46 @@
     />
   </head>
   <body>
+    <!-- HERO SECTION -->
     <section id="home" class="hero-section">
-      <h1 class="hero-title">hi, I'm <span>Isma</span>!</h1>
-      <p class="hero-subtitle" id="hero-subtitle"></p>
-      <!-- <p class="hero-intro" id="hero-intro"></p> -->
-      <div class="hero-buttons-section">
-        <a class="hero-button" href="#portfolio">view my work</a>
-        <a id="hero-cv-link" class="hero-button">download cv</a>
-      </div>
-      <div class="socials-section">
-        <a
-          id="hero-mail-link"
-          class="social-icon"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-        <a
-          id="hero-linkedin-link"
-          class="social-icon"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a
-          id="hero-itchio-link"
-          class="social-icon"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i class="fa-brands fa-itch-io"></i>
-        </a>
+      <div class="hero-content">
+        <h1 class="hero-title">hi, I'm <span>Isma</span>!</h1>
+        <p class="hero-subtitle" id="hero-subtitle"></p>
+        <!-- <p class="hero-intro" id="hero-intro"></p> -->
+        <div class="hero-buttons-section">
+          <a class="hero-button" href="#portfolio">view my work</a>
+          <a id="hero-cv-link" class="hero-button">download cv</a>
+        </div>
+        <div class="socials-section">
+          <a
+            id="hero-mail-link"
+            class="social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a
+            id="hero-linkedin-link"
+            class="social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a
+            id="hero-itchio-link"
+            class="social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-itch-io"></i>
+          </a>
+        </div>
       </div>
     </section>
 
+    <!-- ABOUT SECTION -->
     <section id="about" class="about-section">
       <h2 class="section-title">about me</h2>
       <div class="about-content">
@@ -59,23 +63,114 @@
       </div>
     </section>
 
+    <!-- SERVICES SECTION -->
     <section id="services" class="services-section">
       <h2 class="section-title">what I do</h2>
       <div class="services-content">
-        <div>
-          <h3 id="whatIDo-section1-title"></h3>
-          <p id="whatIDo-section1-subtitle"></p>
+        <div class="services-card">
+          <div class="services-card-icon-background">
+            <i class="services-card-icon fa-solid fa-laptop-code"></i>
+          </div>
+          <h3 id="whatIDo-section1-title" class="services-card-title"></h3>
+          <p id="whatIDo-section1-text" class="services-card-text"></p>
         </div>
-        <div>
-          <h3 id="whatIDo-section2-title"></h3>
-          <p id="whatIDo-section2-subtitle"></p>
+        <div class="services-card">
+          <div class="services-card-icon-background">
+            <i class="services-card-icon fa-solid fa-gamepad"></i>
+          </div>
+          <h3 id="whatIDo-section2-title" class="services-card-title"></h3>
+          <p id="whatIDo-section2-text" class="services-card-text"></p>
         </div>
-        <div>
-          <h3 id="whatIDo-section3-title"></h3>
-          <p id="whatIDo-section3-subtitle"></p>
+        <div class="services-card">
+          <div class="services-card-icon-background">
+            <i class="services-card-icon fa-solid fa-mobile-screen"></i>
+          </div>
+          <h3 id="whatIDo-section3-title" class="services-card-title"></h3>
+          <p id="whatIDo-section3-text" class="services-card-text"></p>
+        </div>
+        <div class="services-card">
+          <div class="services-card-icon-background">
+            <i class="services-card-icon fa-solid fa-pen-ruler"></i>
+          </div>
+          <h3 id="whatIDo-section4-title" class="services-card-title"></h3>
+          <p id="whatIDo-section4-text" class="services-card-text"></p>
+        </div>
+        <div class="services-card">
+          <div class="services-card-icon-background">
+            <i class="services-card-icon fa-solid fa-ellipsis"></i>
+          </div>
+          <h3 id="whatIDo-section5-title" class="services-card-title"></h3>
+          <p id="whatIDo-section5-text" class="services-card-text"></p>
         </div>
       </div>
     </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio-section">
+      <h2 class="section-title">my work</h2>
+      <div id="work-container" class="portfolio-card-container"></div>
+      <h2 class="section-title">my projects</h2>
+      <div id="projects-container" class="portfolio-card-container"></div>
+      <div id="small-projects-container" class="portfolio-card-container"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <h2 class="section-title">let's chat!</h2>
+
+      <div class="socials-section">
+        <a
+          id="contact-mail-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a
+          id="contact-linkedin-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a
+          id="contact-itchio-link"
+          class="social-icon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-itch-io"></i>
+        </a>
+      </div>
+      <div class="contact-content">
+        <div>formulario</div>
+        <div>fact</div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <p>© 2026 Ismael Moyano</p>
+      </div>
+    </footer>
+
+    <template id="portfolio-card-template">
+      <div>
+        <h3 class="portfolio-card-title"></h3>
+        <h4 class="portfolio-card-subtitle"></h4>
+        <img class="portfolio-card-image" />
+      </div>
+    </template>
+
+    <template id="small-portfolio-card-template">
+      <div>
+        <h3 class="small-portfolio-card-title"></h3>
+        <img class="small-portfolio-card-image" />
+      </div>
+    </template>
   </body>
   <script src="data.js"></script>
   <script src="script.js"></script>

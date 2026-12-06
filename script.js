@@ -44,37 +44,37 @@ document.getElementById("about-section4-subtitle").textContent =
 
 document.getElementById("whatIDo-section1-title").textContent =
   whatIDo.section1.title;
-document.getElementById("whatIDo-section1-subtitle").textContent =
-  whatIDo.section1.subtitle;
+document.getElementById("whatIDo-section1-text").textContent =
+  whatIDo.section1.text;
 
 document.getElementById("whatIDo-section2-title").textContent =
   whatIDo.section2.title;
-document.getElementById("whatIDo-section2-subtitle").textContent =
-  whatIDo.section2.subtitle;
+document.getElementById("whatIDo-section2-text").textContent =
+  whatIDo.section2.text;
 
 document.getElementById("whatIDo-section3-title").textContent =
   whatIDo.section3.title;
-document.getElementById("whatIDo-section3-subtitle").textContent =
-  whatIDo.section3.subtitle;
+document.getElementById("whatIDo-section3-text").textContent =
+  whatIDo.section3.text;
 
 document.getElementById("whatIDo-section4-title").textContent =
   whatIDo.section4.title;
-document.getElementById("whatIDo-section4-subtitle").textContent =
-  whatIDo.section4.subtitle;
+document.getElementById("whatIDo-section4-text").textContent =
+  whatIDo.section4.text;
 
 document.getElementById("whatIDo-section5-title").textContent =
   whatIDo.section5.title;
-document.getElementById("whatIDo-section5-subtitle").textContent =
-  whatIDo.section5.subtitle;
+document.getElementById("whatIDo-section5-text").textContent =
+  whatIDo.section5.text;
 
 work.forEach((p) => {
   document.getElementById("work-container").appendChild(addProjectCard(p));
-  document.getElementById("modals-container").appendChild(addModal(p));
+  //document.getElementById("modals-container").appendChild(addModal(p));
 });
 
 projects.forEach((p) => {
   document.getElementById("projects-container").appendChild(addProjectCard(p));
-  document.getElementById("modals-container").appendChild(addModal(p));
+  //document.getElementById("modals-container").appendChild(addModal(p));
 });
 
 smallProjects.forEach((p) => {
@@ -89,17 +89,18 @@ document.getElementById("contact-itchio-link").href = hero.itchioLink;
 
 function addProjectCard(p) {
   const cardTemplate = document
-    .getElementById("project-card-template")
+    .getElementById("portfolio-card-template")
     .content.cloneNode(true);
 
-  cardTemplate.querySelector(".card-title").textContent = p.title;
-  cardTemplate.querySelector(".card-subtitle").textContent = p.subtitle;
+  cardTemplate.querySelector(".portfolio-card-title").textContent = p.title;
+  cardTemplate.querySelector(".portfolio-card-subtitle").textContent =
+    p.subtitle;
 
-  cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
+  /* cardTemplate.querySelector(".portfolio-card-tags-container").innerHTML = p.tags
     .map((j, i) => addTag(j, i))
-    .join("");
+    .join(""); */
 
-  cardTemplate.querySelector(".card-image").src = p.image;
+  cardTemplate.querySelector(".portfolio-card-image").src = p.image;
 
   //cardTemplate.querySelector(".card-onclick").classList.add(p.id + "-modal-button");
 
@@ -108,16 +109,17 @@ function addProjectCard(p) {
 
 function addSmallProjectCard(p) {
   const cardTemplate = document
-    .getElementById("small-project-card-template")
+    .getElementById("small-portfolio-card-template")
     .content.cloneNode(true);
 
-  cardTemplate.querySelector(".card-title").textContent = p.title;
+  cardTemplate.querySelector(".small-portfolio-card-title").textContent =
+    p.title;
 
-  cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
+  /* cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
     .map((j, i) => addTag(j, i))
     .join("");
-
-  cardTemplate.querySelector(".card-image").src = p.image;
+ */
+  cardTemplate.querySelector(".small-portfolio-card-image").src = p.image;
 
   /* cardTemplate.querySelector(".card-onclick").onclick = () => {
     window.open(p.link, "_blank", "noopener,noreferrer");
