@@ -11,6 +11,30 @@
     />
   </head>
   <body>
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+      <div class="nav-bar-container">
+        <h3 class="nav-bar-title">Ismael Moyano</h3>
+        <ul class="nav-bar-list">
+          <li class="nav-bar-list-item">
+            <a href="#home">Home</a>
+          </li>
+          <li class="nav-bar-list-item">
+            <a href="#about">About me</a>
+          </li>
+          <li class="nav-bar-list-item">
+            <a href="#services">What I do</a>
+          </li>
+          <li class="nav-bar-list-item">
+            <a href="#portfolio">My work</a>
+          </li>
+          <li class="nav-bar-list-item">
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
     <!-- HERO SECTION -->
     <section id="home" class="hero-section">
       <div class="hero-content">
@@ -18,8 +42,8 @@
         <p class="hero-subtitle" id="hero-subtitle"></p>
         <!-- <p class="hero-intro" id="hero-intro"></p> -->
         <div class="hero-buttons-section">
-          <a class="hero-button" href="#portfolio">view my work</a>
-          <a id="hero-cv-link" class="hero-button">download cv</a>
+          <a class="hero-button-view" href="#portfolio">view my work</a>
+          <a id="hero-cv-link" class="hero-button-cv">download cv</a>
         </div>
         <div class="socials-section">
           <a
@@ -111,7 +135,10 @@
       <div id="work-container" class="portfolio-card-container"></div>
       <h2 class="section-title">my projects</h2>
       <div id="projects-container" class="portfolio-card-container"></div>
-      <div id="small-projects-container" class="portfolio-card-container"></div>
+      <div
+        id="small-projects-container"
+        class="small-portfolio-card-container"
+      ></div>
     </section>
 
     <!-- CONTACT SECTION -->
@@ -158,17 +185,27 @@
     </footer>
 
     <template id="portfolio-card-template">
-      <div>
-        <h3 class="portfolio-card-title"></h3>
-        <h4 class="portfolio-card-subtitle"></h4>
-        <img class="portfolio-card-image" />
+      <div class="portfolio-card">
+        <div class="portfolio-card-image-section">
+          <img class="portfolio-card-image" />
+        </div>
+        <div class="portfolio-card-text-section">
+          <h3 class="portfolio-card-title"></h3>
+          <h4 class="portfolio-card-subtitle"></h4>
+          <div class="portfolio-tags-container"></div>
+        </div>
       </div>
     </template>
 
     <template id="small-portfolio-card-template">
-      <div>
-        <h3 class="small-portfolio-card-title"></h3>
-        <img class="small-portfolio-card-image" />
+      <div class="small-portfolio-card">
+        <div class="small-portfolio-card-image-section">
+          <img class="small-portfolio-card-image" />
+        </div>
+        <div class="small-portfolio-card-text-section">
+          <h3 class="small-portfolio-card-title"></h3>
+          <div class="portfolio-tags-container"></div>
+        </div>
       </div>
     </template>
   </body>

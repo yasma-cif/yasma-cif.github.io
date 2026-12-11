@@ -96,9 +96,9 @@ function addProjectCard(p) {
   cardTemplate.querySelector(".portfolio-card-subtitle").textContent =
     p.subtitle;
 
-  /* cardTemplate.querySelector(".portfolio-card-tags-container").innerHTML = p.tags
+  cardTemplate.querySelector(".portfolio-tags-container").innerHTML = p.tags
     .map((j, i) => addTag(j, i))
-    .join(""); */
+    .join("");
 
   cardTemplate.querySelector(".portfolio-card-image").src = p.image;
 
@@ -115,10 +115,10 @@ function addSmallProjectCard(p) {
   cardTemplate.querySelector(".small-portfolio-card-title").textContent =
     p.title;
 
-  /* cardTemplate.querySelector(".card-tags-container").innerHTML = p.tags
+  cardTemplate.querySelector(".portfolio-tags-container").innerHTML = p.tags
     .map((j, i) => addTag(j, i))
     .join("");
- */
+
   cardTemplate.querySelector(".small-portfolio-card-image").src = p.image;
 
   /* cardTemplate.querySelector(".card-onclick").onclick = () => {
@@ -157,7 +157,7 @@ function addModal(p) {
 
 function addTag(t, i) {
   return `
-    <span class="px-2 py-1 tag-${i + 1} text-primary-color-${i + 2} rounded text-xs">${t}</span>
+    <span class="portfolio-tag">${t}</span>
   `;
 }
 
