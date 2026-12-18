@@ -136,6 +136,8 @@ a {
   /* border-radius: calc(infinity * 1px); */
   color: var(--crust-color);
   font-weight: 700;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .hero-button-cv {
@@ -145,6 +147,8 @@ a {
   /* border-radius: calc(infinity * 1px); */
   color: var(--text-color);
   font-weight: 700;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .socials-section {
@@ -442,19 +446,46 @@ a {
 }
 
 .contact-content {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
   align-items: center;
   justify-content: center;
   gap: 1rem;
   width: 100%;
   max-width: 80rem;
-  margin: 0 auto;
+  margin: 2rem auto 0 auto;
   padding: 0 2rem;
 
   @media (max-width: 900px) {
     grid-template-columns: 1fr;
   }
+}
+
+.facts-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  text-align: center;
+  background-color: var(--surface-color);
+  padding: 2rem;
+  min-height: 16rem;
+  width: 32rem;
+}
+
+.fact-text {
+  margin-top: 1rem;
+}
+
+.refact-button {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  padding: 0.7rem 1.8rem;
+  background: var(--primary-color-3);
+  color: var(--crust-color);
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .footer {

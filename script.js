@@ -1,7 +1,7 @@
 document.getElementById("hero-subtitle").innerHTML = hero.subtitle
   .map((j) => {
     return `
-    <span class="subtitle-dash">/</span><span>${j}</span> 
+    <span class="subtitle-dash">/</span><span>${j}</span>
   `;
   })
   .join("")
@@ -215,8 +215,7 @@ function refact() {
     return facts[result];
   };
 
-  document.getElementsByClassName("fact-container")[0].innerHTML =
-    randomMessage();
+  document.getElementById("fact-container").innerHTML = randomMessage();
 }
 
 const refactBtn = document.querySelectorAll(".refact-button");

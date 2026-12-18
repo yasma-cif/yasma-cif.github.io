@@ -12,10 +12,10 @@ const hero = {
 
 const about = {
   description: [
-    `Fascinated by computers since I was a kid, I have always loved learning about new technologies, how they work, and 
+    `Fascinated by computers since I was a kid, I have always loved learning about new technologies, how they work, and
     how to use them to craft cool things. To me, programming is a tool for endless creativity.`,
-    `In my 5 years of experience as a Software Engineer, I have been able to work on a wide range of projects: from web 
-    apps to mobile, games and VR. Taking ownership of products from design to store release, and maintaining live-service 
+    `In my 5 years of experience as a Software Engineer, I have been able to work on a wide range of projects: from web
+    apps to mobile, games and VR. Taking ownership of products from design to store release, and maintaining live-service
     applications. I wonder what awaits next!`,
   ],
   section1: {
@@ -83,8 +83,8 @@ const work = [
     id: "bodycombat",
     video: "media/bodycombat/videos/bodycombat_banner.mp4",
     description: [
-      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
-      based on the widely acclaimed Bodycombat training program, released 
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game
+      based on the widely acclaimed Bodycombat training program, released
       for Meta Quest and PlayStation VR using Unity.`,
       `They are inspired by the absurdist style of Wario Ware and Rhythm
       Heaven, and will be compiled in a future Steam release.`,
@@ -99,8 +99,8 @@ const work = [
     id: "danievan",
     video: "media/danievan/videos/danievan_banner.mp4",
     description: [
-      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
-      based on the widely acclaimed Bodycombat training program, released 
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game
+      based on the widely acclaimed Bodycombat training program, released
       for Meta Quest and PlayStation VR using Unity.`,
       `They are inspired by the absurdist style of Wario Ware and Rhythm
       Heaven, and will be compiled in a future Steam release.`,
@@ -115,8 +115,8 @@ const work = [
     id: "hitchhiker",
     video: "media/hitchhiker/videos/hitchhiker_banner.mp4",
     description: [
-      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
-      based on the widely acclaimed Bodycombat training program, released 
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game
+      based on the widely acclaimed Bodycombat training program, released
       for Meta Quest and PlayStation VR using Unity.`,
       `They are inspired by the absurdist style of Wario Ware and Rhythm
       Heaven, and will be compiled in a future Steam release.`,
@@ -147,8 +147,8 @@ const projects = [
     id: "brokenechoes",
     video: "media/brokenechoes/videos/brokenechoes_banner.mp4",
     description: [
-      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
-      based on the widely acclaimed Bodycombat training program, released 
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game
+      based on the widely acclaimed Bodycombat training program, released
       for Meta Quest and PlayStation VR using Unity.`,
       `They are inspired by the absurdist style of Wario Ware and Rhythm
       Heaven, and will be compiled in a future Steam release.`,
@@ -163,8 +163,8 @@ const projects = [
     id: "pinzo",
     video: "media/pinzo/videos/pinzo_banner.mp4",
     description: [
-      `Les Mills Bodycombat is a Virtual Reality live service fitness game 
-      based on the widely acclaimed Bodycombat training program, released 
+      `Les Mills Bodycombat is a Virtual Reality live service fitness game
+      based on the widely acclaimed Bodycombat training program, released
       for Meta Quest and PlayStation VR using Unity.`,
       `They are inspired by the absurdist style of Wario Ware and Rhythm
       Heaven, and will be compiled in a future Steam release.`,
