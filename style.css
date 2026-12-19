@@ -1,11 +1,11 @@
 @font-face {
-  font-family: "JetBrainsMono";
-  src: url("./media/fonts/JetBrainsMono.ttf") format("truetype");
+  font-family: 'JetBrainsMono';
+  src: url('./media/fonts/JetBrainsMono.ttf') format('truetype');
 }
 
 @font-face {
-  font-family: "OpenSans";
-  src: url("./media/fonts/Open Sans.ttf") format("truetype");
+  font-family: 'OpenSans';
+  src: url('./media/fonts/Open Sans.ttf') format('truetype');
 }
 
 :root {
@@ -21,7 +21,7 @@
 }
 
 * {
-  font-family: "OpenSans", sans-serif;
+  font-family: 'OpenSans', sans-serif;
   box-sizing: border-box;
   padding: 0;
   margin: 0;
@@ -182,7 +182,7 @@ a {
 .about-content {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  grid-template-areas: "text image";
+  grid-template-areas: 'text image';
   align-items: center;
   justify-content: center;
   gap: 1rem;
@@ -194,8 +194,8 @@ a {
   @media (max-width: 900px) {
     grid-template-columns: 1fr;
     grid-template-areas:
-      "image"
-      "text";
+      'image'
+      'text';
   }
 }
 
