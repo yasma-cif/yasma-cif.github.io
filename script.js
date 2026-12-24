@@ -87,6 +87,8 @@ function addProjectCard(p) {
 
   cardTemplate.querySelector('.portfolio-card-image').src = p.image;
 
+  cardTemplate.querySelector('.portfolio-card-video').src = p.video;
+
   //cardTemplate.querySelector(".card-onclick").classList.add(p.id + "-modal-button");
 
   return cardTemplate;
