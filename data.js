@@ -4,7 +4,7 @@ const hero = {
     "Welcome to my webpage! Here you will find info about me, my skillset and my work. Feel free to reach out!",
   cvLink: "/resume",
   mailLink: "mailto:yasma.cif@gmail.com",
-  linkedinLink: "https://www.linkedin.com/in/yasmacif/",
+  linkedinLink: "https://www.linkedin.com/in/ismaelmoyano/",
   itchioLink: "https://yasma.itch.io/",
 };
 
@@ -12,7 +12,7 @@ const about = {
   description: [
     `Fascinated by computers since I was a kid, I have always loved learning about new technologies, how they work, and 
     how to use them to craft cool things. To me, programming is a tool for endless creativity.`,
-    `In my 5 years of experience as a Software Engineer, I have been able to work on a wide range of projects: from web 
+    `In my years of experience as a Software Engineer, I have been able to work on a wide range of projects: from web 
     apps to mobile, games and VR. Taking ownership of products from design to store release, and maintaining live-service 
     applications. I wonder what awaits next!`,
   ],

@@ -1,5 +1,4 @@
 document.getElementById("hero-subtitle").textContent = hero.subtitle;
-document.getElementById("hero-intro").textContent = hero.intro;
 document.getElementById("hero-cv-link").href = hero.cvLink;
 document.getElementById("hero-mail-link").href = hero.mailLink;
 document.getElementById("hero-linkedin-link").href = hero.linkedinLink;
@@ -14,26 +13,6 @@ document.getElementById("about-description").innerHTML = about.description
   `;
   })
   .join("");
-
-document.getElementById("about-section1-title").textContent =
-  about.section1.title;
-document.getElementById("about-section1-subtitle").textContent =
-  about.section1.subtitle;
-
-document.getElementById("about-section2-title").textContent =
-  about.section2.title;
-document.getElementById("about-section2-subtitle").textContent =
-  about.section2.subtitle;
-
-document.getElementById("about-section3-title").textContent =
-  about.section3.title;
-document.getElementById("about-section3-subtitle").textContent =
-  about.section3.subtitle;
-
-document.getElementById("about-section4-title").textContent =
-  about.section4.title;
-document.getElementById("about-section4-subtitle").textContent =
-  about.section4.subtitle;
 
 document.getElementById("whatIDo-section1-title").textContent =
   whatIDo.section1.title;

@@ -250,3 +250,8 @@ html {
   max-width: 900px;
   margin: 0 auto;
 }
+
+.refact-button {
+  -webkit-user-select: none;
+  user-select: none;
+}

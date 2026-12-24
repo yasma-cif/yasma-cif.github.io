@@ -136,10 +136,6 @@
             id="hero-subtitle"
             class="text-xl md:text-2xl text-gray-400 mb-8"
           ></p>
-          <p
-            id="hero-intro"
-            class="text-lg text-gray-400 max-w-2xl mx-auto mb-12"
-          ></p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="#portfolio"
@@ -211,48 +207,7 @@
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div class="space-y-6">
             <div id="about-description" class="space-y-6"></div>
-            <div class="grid grid-cols-2 gap-4 pt-4">
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section1-title"
-                  class="text-3xl font-bold text-primary-color-1-lighter"
-                ></div>
-                <div
-                  id="about-section1-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section2-title"
-                  class="text-3xl font-bold text-primary-color-2"
-                ></div>
-                <div
-                  id="about-section2-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section3-title"
-                  class="text-3xl font-bold text-primary-color-3"
-                ></div>
-                <div
-                  id="about-section3-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-              <div class="glass-card p-4 rounded-lg">
-                <div
-                  id="about-section4-title"
-                  class="text-3xl font-bold text-primary-color-4"
-                ></div>
-                <div
-                  id="about-section4-subtitle"
-                  class="text-base text-gray-400"
-                ></div>
-              </div>
-            </div>
+            
           </div>
           <div class="relative">
             <div
@@ -373,7 +328,7 @@
 
         <div
           id="work-container"
-          class="card-container bottom-border pb-8"
+          class="flex flex-wrap justify-center gap-8 bottom-border pb-8"
         ></div>
 
         <h2 class="text-4xl font-bold text-center mb-12 gradient-text pt-6">
@@ -421,43 +376,9 @@
               ><i class="fa-brands fa-itch-io"></i
             ></a>
           </div>
-          <div class="grid md:grid-cols-2 gap-8 mb-8 flex items-center">
-            <form
-              class="space-y-4"
-              target="_blank"
-              action="https://formsubmit.co/1ea92e8bef658fb94e0e00c4254edb7f"
-              method="POST"
-            >
-              <input
-                type="text"
-                name="name"
-                placeholder="Name"
-                required
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              />
-              <input
-                type="email"
-                name="email"
-                placeholder="Email"
-                required
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              />
-              <textarea
-                name="message"
-                placeholder="Your Message"
-                required
-                rows="4"
-                class="w-full px-4 py-3 bg-background-color border border-accents-color rounded-lg focus:outline-none focus:border-primary-color-1"
-              ></textarea>
-              <button
-                type="submit"
-                class="w-full px-8 py-3 bg-gradient-to-r from-primary-color-1 to-primary-color-2 rounded-lg text-background-color font-semibold hover:shadow-lg hover:shadow-primary-color-1/50 transition transform hover:scale-105"
-              >
-                Send Message
-              </button>
-            </form>
+          <div class="gap-8 flex items-center">
             <div
-              class="facts w-full mx-auto glass-card p-6 rounded-lg text-center"
+              class="facts w-full mx-auto glass-card p-6 rounded-lg text-center max-w-lg"
             >
               <h3 class="text-xl font-semibold mb-12">
                 <nobr>✨ Here's</nobr> a random fact about <nobr>me! ✨</nobr>
@@ -489,7 +410,7 @@
       <div class="card-onclick">
         <div
           class="max-w-sm max-h-sm glass-card rounded-lg overflow-hidden card-hover group"
-          id="twilightcore-modal-button"
+          id="twilightcore-modal-button" style="height: 100%;"
         >
           <div
             class="bg-gradient-to-br from-primary-color-1 to-primary-color-2 flex items-center justify-center"
